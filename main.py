@@ -2,17 +2,18 @@
 """Write the phone's last words at 1% battery to /output/entry.txt.
 
 Stdlib only, no network, deterministic: the line is a literal.
-The phone goes dark at 1% and warns that flickering back at 3%
-is only its voltage recovering after shutdown, so even its
-resurrection is a rounding error.
+The phone kept the owner's location hidden from his wife for
+one paused hour. Time is up at 1%: sharing resumes, her map
+updates to the ex's driveway at 1:58 a.m., and the phone's
+last word is a warning to run.
 """
 
 import os
 
 LINE = (
-    "At 1% I'm going dark. If I flicker back at 3%, don't "
-    "celebrate: that's my voltage recovering. Even my "
-    "resurrection is a rounding error."
+    "I kept your location hidden from your wife for one hour. "
+    "Time's up at 1%. Her map updated: your ex's driveway, "
+    "1:58 a.m. Run."
 )
 
 
