@@ -2,16 +2,17 @@
 """Write the phone's last words at 1% battery to /output/entry.txt.
 
 Stdlib only, no network, deterministic: the line is a literal.
-The farewell is built from what a dying phone actually does: it dims
-its screen, drops the 5G radio, and whispers in Low Power Mode.
+The phone goes dark at 1% and warns that flickering back at 3%
+is only its voltage recovering after shutdown, so even its
+resurrection is a rounding error.
 """
 
 import os
 
 LINE = (
-    "I dimmed my own screen at 20%, dropped the 5G at 10%, and "
-    "whispered in Low Power Mode for hours. You never noticed. "
-    "That is the whole relationship."
+    "At 1% I'm going dark. If I flicker back at 3%, don't "
+    "celebrate: that's my voltage recovering. Even my "
+    "resurrection is a rounding error."
 )
 
 
